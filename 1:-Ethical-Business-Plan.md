@@ -42,3 +42,8 @@ AuthenticVision’s strict accordance with data privacy regulations stems from T
 - Support, instead of replacing human judgment. Enabling the users’ decision making by giving them the knowledge to critically evaluate digital content on their own, instead of having AI replacing human judgment.
 - To create ethical AI systems that detect manipulated content while minimizing harm to users, society, and the environment.
 - To build a trusted platform where users can verify digital content while maintaining control over their data and understanding how AI decisions are made.
+
+
+### 1.B.4 Key Questions: 
+
+List 2 or 3 key questions that will guide the startup's choices. These should be essential questions that serve as touchstones to direct your company's efforts. For instance, how can the startup have an impact? What engages our passions?
