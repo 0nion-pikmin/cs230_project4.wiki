@@ -13,7 +13,9 @@ AuthenticVision’s goal is to provide users and companies with a web applicatio
 Additionally, the product aims to minimize AI data centers’ impact on the environment, while still providing highly accurate and fast service, while still following data privacy and security regulations. Lastly, the company seeks to build long-term trust with users by continuously improving the AI model’s accuracy through user feedback, appeals, performance reports, and regular retraining.
 
 
-### 1.B.2 Idea Origination: where did your idea come from ( a class, a job, a need)?
+### 1.B.2 Idea Origination: 
+
+where did your idea come from ( a class, a job, a need)?
 
 One of the most common misuses of generative AI is misinformation. With AI, users can create realistic videos of fake events, then post it on social media for defamation or to sow discord. One famous example is Donald Trump posted a realistic looking AI-generated video showing Barack Obama being arrested on social media in the The Economic Times 2025.
 
@@ -24,7 +26,7 @@ Another reason behind this product’s detailed analysis output is automation bi
 AuthenticVision’s strict accordance with data privacy regulations stems from TryHackMe controversy, an cybersecurity training platform that has been using the users data to train TryHackMe founder’s new startup called NoScope, an AI pentesting company. Including minors, TryHackMe users had not been informed of their data being used in such ways. There is also no way to delete their data.
 
 
-### 1.B.3 Purpose/Values/Mission: what is the purpose, values, and mission?
+### 1.B.3 Purpose/Values/Mission: 
 
 **Purpose:**
 - To provide users with transparent, evidence-based assessments of digital content authenticity while clearly emphasizing that the AI detection outputs are not definitive truth.
