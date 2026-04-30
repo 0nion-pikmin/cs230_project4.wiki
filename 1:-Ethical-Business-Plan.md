@@ -47,3 +47,9 @@ AuthenticVision’s strict accordance with data privacy regulations stems from T
 ### 1.B.4 Key Questions: 
 
 List 2 or 3 key questions that will guide the startup's choices. These should be essential questions that serve as touchstones to direct your company's efforts. For instance, how can the startup have an impact? What engages our passions?
+
+- “What services can we provide in a developing industry?”
+- “How can we resolve ethical issues regarding developing technologies?”
+- How can we deliver fast and accurate AI analysis results without harming the environment or the users?
+- How can we deliver accurate AI analysis results even with the AI biases? 
+
