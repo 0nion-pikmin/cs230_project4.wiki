@@ -99,7 +99,7 @@ Content creator | high | low | high | high
 Government | low | mid | high | high
 
 ### Analysis of Ethical Impact Risk:
-**1. General social media user: **
+**1. General social media user:**
 
 The financial risk for the general users is low, because other than the subscription fee to use this product, they don’t lose more money. Their privacy risk is also low as AuthenticVision product analyzes provided video content, but not specifically the user’s personal data. To further minimize this risk, this product only uses the user’s provided video content for training with the user’s explicit permission. Otherwise, the uploaded videos will be deleted within 24 hours.
 
@@ -112,7 +112,7 @@ The **financial risk** for content creators is **high**, because people are more
 
 The **risk of conflicting interest** is **high**, because creators want visibility for more view count, while platforms may suppress flagged content or put a warning on said content, making viewers less likely to watch said video. The **risk of violation of rights** is **high**, because even if the video is correctly flagged as AI-generated, this still harms the content creator’s freedom of expression because this verdict will still harm viewership. And if the video is wrongly flagged, this wrong verdict will cause reputational harm as viewers prefer human-created content.
 
-**3. Government: **
+**3. Government:**
 The financial risk for the government is low, because like the general public, they don’t lose money besides the small subscription fee. The privacy risk is medium because the government might use private content from their political opponents for specific political gain, such as defamation like in Trump creating a deepfake of Obama being imprisoned in [20].
   
 The conflict of interest is high because the general public wants privacy and freedom of expression, while the government wants public safety. This means the government might use the general public’s private content for surveillance purposes [21]. The risk of violation of rights is high, because the government might rely on deepfake for defamation purposes [20].
@@ -123,12 +123,13 @@ AuthenticVision will have a disclaimer informing users that this product might n
 ### Safeguard #2: Customer feedback section
 
 If a customer thinks the result is wrong, they can file a complaint. In response, AuthenticVision will manually verify the video through expert verification. In [1], IBM recommends human verification to double check the result. If the customer complaint was right, AuthenticVision will retrain the AI model that the web app product is using for AI-generated video detection. The experts responsible for manual AI verification will be from the top AI companies and well known researchers.
+
 **OKR #2: Product Speed**
 ## 1.C.2.1 OKR 2 Objective and Key Result
 
 The selected OKR is the product speed. For each uploaded video, the product must output its analysis within 3 seconds, while achieving at least 95% confidence that the uploaded video is AI-generated. Another checkpoint is that the AI model can handle 10,000 checks at the same time, while still maintaining the desired output speed and accuracy.
 
-**Stakeholders (interested parties, who, when, how they’re affected): **
+### Stakeholders (interested parties, who, when, how they’re affected): 
 
 The three main stakeholders will be the general public, social media companies, and the communities living near AI data centers. First, the general public of all ages are affected by the speed of information exposure from AI-generated videos. This is especially true if they are heavy users of video-based platforms like Tiktok or Youtube. High-risk groups include teens and young adults (ages 13–25) and older adults (60+), who consume large volumes of video content and have varying levels of digital literacy. As a result, fast and accurate deepfake detection is essential to limit exposure to misinformation and reduce its spread.
 
@@ -136,7 +137,7 @@ Second, the social media companies, the biggest paying customers of AuthenticVis
 
 Lastly, the communities living near AuthenticVision’s AI data centers. High performing AI models have a high energy consumption rate, which increases the local electricity and water bills. The noise pollution and carbon emission from these facilities will also harm nearby communities. This can worsen the locals’ health, sleep quality, and overall quality of life [6]. In short, the AI data centers that make up AuthenticVision’s infrastructure have serious financial and health implications.
 
-**Customer base’s demographics (including factors such as income, race, gender, interests):**
+### Customer base’s demographics (including factors such as income, race, gender, interests):
 
 The demographics most affected by AuthenticVision’s deepfake detection product is the low digital literacy users, who consist of new Internet users, not tech savvy people, and older adults. Whether it is from the user’s naivete or lack of technical experience, these users are more likely to trust AuthenticVision’s automated analysis output as truth. They are also interested in this deepfake detection product because it simplifies their decision-making. In short, using AuthenticVision saves low digital literacy users time.
 
@@ -144,11 +145,11 @@ The second affected customer base’s demographics is the high risk information 
 
 Users with diverse income and education levels are interested in this product. Due to having limited resources for verifying information, individuals with lower income or education may rely on AuthenticVision’s speed. On the other hand, highly educated users, like journalists and researchers, depend on accuracy for their professional work. For people with high income, such as politicians, journalists, and influencers, they rely on accurate information to avoid reputation and financial loss. These high-income users also expect high-quality service.
 
-**Organization or governments that are stakeholders:**
+### Organization or governments that are stakeholders:
 
 The main organizations interested in this product’s detection speed are social media companies (Facebook, Twitter, etc.) which rely on fast detection to build user trust and protect those users against harmful AI-generated content, and the Environmental Protection Agency (EPA), which is concerned with the environmental impact of the data centers supporting AI technology.
 
-**The relationship between the three main stakeholders:**
+### The relationship between the three main stakeholders:
 
 The relationship between the three main stakeholders is give and take. The general public consumes content provided by social media platforms, which lets companies generate profit through user engagement and data collection. However, the relationship between these stakeholders with the communities near data centers is more complex. While social media users and companies benefit from high-performance technology, local communities bear the environmental and economic costs of hosting the physical infrastructure. Some of such costs is the increased energy and water use, noise, and carbon emissions that worsen the quality of life. At the same time, these communities may have more job opportunities related to data center construction and operations.
 ## 1.C.2.2 OKR 2 Metric(s) with Experiment(s)
@@ -173,9 +174,9 @@ User | Mid | Low | Mid | High
 Company | High | Low | Mid | Mid
 Community | High | Low | High | High
 
-**Analysis of Ethical Impact Risk: **
+### Analysis of Ethical Impact Risk:
 
-**1. General social media user: **
+**1. General social media user:**
 
 The financial risk for the general users is medium, because the financial loss depends on how close they live near the AI data centers. The closer they are, the higher their electrical and water bills are. Their privacy risk is low as privacy risk does not relate to environmental impact. 
 
@@ -187,7 +188,7 @@ The financial risk for social media companies is high, because climate changes�
 
 The risk of conflicting interest is medium. Because these companies must balance the high AI performance with environmental responsibility and regulatory compliance. For example, in February 2026, EdgeCore’s data center at Monterey Park was forced to halt construction due to local communities’ protest [19]. The risk of violation of rights is medium, because environmental damage can lead to legal consequences and reputational harm. In a similar case, the Mississippi locals filed a class-action lawsuit against Amazon in February 2026 for Clean Water Act violations [19].
 
-**3. Communities near data centers: **
+**3. Communities near data centers:**
 The financial risk for this stakeholder is high due to the increased water and electricity bills. The air, water, and noise pollution will also impact their health, which increases the local’s medical expenses. Privacy risk is low, because similar to social media users, privacy risk does not relate to the environmental impact.
 
 The risk of conflicting interest is high. While data centers increase AI performance, and can bring more job opportunities in construction and data center operations, this conflicts with the residents’ desire for a safe and healthy living environment. The risk of violation of rights also is high, because environmental degradation will directly harm the community’s quality of life. For example, one of the pieces of evidence used in the Mississippi case was Amazon’s data center drained significant water from the Big Black River, and caused air pollution that increased the local’s childhood asthma rates [19].
@@ -201,29 +202,29 @@ To measure this safeguard effectiveness, Power Usage Effectiveness (PUE) can be 
 ## 1.C.3.1 OKR 3 Objective and Key Result
 User trust is the user’s belief that AuthenticVision operates as a responsible and ethical AI system. Specifically, they believe that this product delivers accurate and timely results while clearly communicating uncertainty, and respecting user autonomy through transparent data usage, privacy protection, and accountability mechanisms such as AI output explanations, user feedback, and AI analysis result appeals. On the customer’s side, the users demonstrate their trust through their behavior such as frequent usage of this tool, reliance on results, and willingness to provide feedback or appeals.
 
-**Stakeholders (interested parties, who, when, how they’re affected): **
-**1. General Social Media Users **
+### Stakeholders (interested parties, who, when, how they’re affected):
+**1. General Social Media Users**
 
 The first stakeholder is the general social media users, who are AuthenticVision’s primary customers. They are of a diverse population with a varied range of age, race, income, and digital literacy. Among this group, people most interested in this product are low income users and less tech-savvy people who do not have much resources for verifying information online. AuthenticVision affects these users every time they rely on this tool to verify content, and when interacting with content after reading this product’s AI analysis. 
 
 If the user trust is high, these users will use this tool more and rely on the analysis for decision-making. On the other hand, if the user trust is low, they will ignore the result, and either  spread misinformation or falsely accuse content creators of creating AI-generated video. Worst of all, these users will not use this product.
 
-**2. Government **
+**2. Government**
 
 The second stakeholder is the government, especially policy makers and politicians, because AuthenticVision can protect them from being exposed to misinformation, especially during high-stakes events such as elections or public emergencies. Similarly to the first stakeholder, this tool affects the government when they use this tool to check the authenticity of videos online. If they trust this product, they will use it more and trust the results. However, if they do not trust AuthenticVision, they will not use this tool, and may impose more regulations such as data protection and AI-related laws on this company. 
 
 **3. Content Creators**
 The third stakeholder is the content creators, especially the ones who create video content for a living. AuthenticVision affects this group when their content is flagged or verified by this tool. If these content creators trust AuthenticVision, they are more likely to accept the analysis output. However, if they do not trust it, these content creators will push back, claim unfair treatment, and share these concerns with their audiences. This can damage AuthenticVision’s reputation and potentially lead to legal disputes.
 
-**Customer base’s demographics (including factors such as income, race, gender, interests):**
+### Customer base’s demographics (including factors such as income, race, gender, interests):
 
 The customer base’s demographics has a wide range in terms of income. Lower-income users are more likely to rely more on platform-integrated tools than using paid verification services from a third party. This is because users tend to trust AI detection services included in big companies more. Another reason is they do not want to spend extra time searching for a third party. In short, lower-income users may prioritize convenience over quality. On the other hand, higher-income users are often more privacy-aware and want the highest level of service. Race is another big part of the demographics. Because people of color may experience lower accuracy in AI detection, user trust differs across racial groups. In short, user trust varies within the user-based demographics. 
 
-**Organization or governments that are stakeholders:**
+### Organization or governments that are stakeholders:
 
 The organizations interested in AuthenticVision are social media companies, since this product’s data handling can affect the user trust towards these companies. The government is also a stakeholder, especially government officials who often deal with misinformation during elections, and public safety. News and media organizations are interested in this tool, because if the analysis is reliable, they can use it for fact-checking.
 
-**The relationship between the three main stakeholders:**
+### The relationship between the three main stakeholders:
 The relationship between the government, content creator, and the users are complex. The government enforces rules and regulations regarding AI content, which AuthenticVision needs to  comply with, and prove it to the public through quarterly and annually reports that are released to the public. Based on these reports and the content creators’ opinions on AuthenticVision, the users decide whether to trust this product. On the content creator’s side, because this tool directly affects their content and reputation, content creators will check this tool and express their opinions to the public, which affects the public’s opinions on AuthenticVision. 
 
 ## 1.C.3.2 OKR 3 Metric(s) with Experiment(s)
@@ -231,7 +232,7 @@ To measure the user trust, AuthenticVision will send a survey asking users from 
 
 **Experiment Objective:** Measure overall user trust in AuthenticVision
 
-Survey content:
+### Survey content:
 
 **Section A: User Demographics**
 
@@ -324,7 +325,7 @@ Users | Low | Low | Mid | High
 Content creator | High | Low | High | High
 Government | Low | Low | High | High
 
-**Analysis of Ethical Impact Risk:**
+### Analysis of Ethical Impact Risk:
 
 **1. General social media user:**
  
