@@ -86,7 +86,7 @@ For false positive rate, obtain the result from The number of real videos being 
 
 ## 1.C.1.3 OKR 1 Ethical Impact(s)/Issues(s)
 
-### Ethical Issue #1: Genuine videos get falsely flagged as AI-generated (False positive) and AI-generated videos being mistaken as real (Low accuracy)
+### Ethical Issue #1: False positive and Low accuracy
 
 **Scenario**: AuthenticVision either falsely flags a genuine video as AI-generated (False positive), or mistakes AI-generated videos as real (Low accuracy)
 
